@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма для обращений студентов</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 15px;
+        }
+        .instructions {
+            background: #e8f4fc;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            border-left: 5px solid #3498db;
+        }
+        .form-frame {
+            width: 100%;
+            height: 1000px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            border: 1px solid #ffeaa7;
+        }
+        .link-button {
+            display: inline-block;
+            background: #2ecc71;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📋 Форма для обращений студентов</h1>
+        
+        <div class="instructions">
+            <h3>📌 Инструкция по заполнению:</h3>
+            <p>1. Заполните ВСЕ поля формы ниже</p>
+            <p>2. Нажмите кнопку "Отправить" внизу формы</p>
+            <p>3. После отправки вы увидите сообщение об успехе</p>
+            <p>4. Все данные автоматически сохраняются в таблицу</p>
+            
+            <a href="https://docs.google.com/spreadsheets/" target="_blank" class="link-button">
+                📊 Посмотреть таблицу с ответами
+            </a>
+            <p style="font-size: 12px; margin-top: 5px;">(Нужно войти в тот же аккаунт Google)</p>
+        </div>
+
+        <!-- ВСТАВЬТЕ СВОЙ URL ФОРМЫ НИЖЕ -->
+        <iframe 
+            class="form-frame" 
+            src="https://docs.google.com/forms/d/e/1FAIpQLSfrPYvm4-dlPRgVcnO8Au__5RIUT8DxWIZSK07s_C3oOQ3hDg/viewform?usp=publish-editor"
+            frameborder="0">
+            Ваш браузер не поддерживает формы. 
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSfrPYvm4-dlPRgVcnO8Au__5RIUT8DxWIZSK07s_C3oOQ3hDg/viewform?usp=publish-editor">Перейдите по прямой ссылке</a>
+        </iframe>
+        
+        <div class="warning">
+            <strong>⚠️ Важно:</strong> Если форма не загружается, убедитесь что вы вставили правильную ссылку в код выше.
+            Для проверки ответов зайдите в 
+            <a href="https://sheets.google.com" target="_blank">Google Таблицы</a> 
+            под тем же аккаунтом, где создавали форму.
+        </div>
+        
+        <p style="text-align: center; margin-top: 30px; color: #7f8c8d;">
+            Сайт работает на GitHub Pages • Форма на Google Forms
+        </p>
+    </div>
+</body>
+</html>
